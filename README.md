@@ -14,13 +14,17 @@ git clone https://github.com/Thregren/jubeat-video-chart-transcription.git ~/.ag
 
 > 请用 $jubeat-video-chart-transcription 抄录这段 EXT 录像。复核同押、长押和音乐起点，导出播放器谱面、精确事件和待复核清单。
 
+## Marker 校对
+
+内置 [10,048 帧的离线校对库](markers/README.md)，可在单格截图上查询设计、动画帧和标准提示时窗。[下载逐帧 PNG 及不同分辨率素材](https://github.com/Thregren/jubeat-video-chart-transcription/releases/tag/markers-v1)。运行完整测试前请先执行 `python3 -m pip install -r requirements.txt`。
+
 ## 工作流程
 
 1. 核对面板方向、视频时间戳和音轨。逐帧提取候选，结合完整动画检查键位及同押。
 2. 对齐音频与判定时间，按难度核实节拍。参阅[同押与音频细则](references/chords-and-audio.md)和 [Marker 时序标准](SKILL.md#marker-时序标准化)。
 3. 导出并读回谱面、事件和校准记录。入库时参阅[目录格式](docs/browser-library.md)。
 
-视频处理由助手结合本地工具完成，通常需要 FFmpeg 和 ffprobe。仓库附带的 Python 程序只负责对照 MIDI 核验已有转录结果。
+视频处理由助手结合本地工具完成，通常需要 FFmpeg 和 ffprobe。附带的 Python 工具支持面板图像匹配和 MIDI 核验。
 
 ## 可选的 MIDI 核验
 
