@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+output/
+work/
+*.mp4
+*.mov
+*.wav
+*.mid
+*.events.json
+*.mc
+audit.json

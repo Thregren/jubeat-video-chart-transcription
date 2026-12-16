@@ -1,0 +1,6 @@
+interface:
+  display_name: "jubeat 实机视频抄谱"
+  short_description: "从实机录像还原 jubeat 逐音符谱面、音频与核验记录"
+  default_prompt: "Use $jubeat-video-chart-transcription to transcribe and verify this jubeat gameplay recording."
+policy:
+  allow_implicit_invocation: true
