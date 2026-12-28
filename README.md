@@ -24,7 +24,7 @@ git clone https://github.com/Thregren/jubeat-video-chart-transcription.git ~/.ag
 2. 对齐音频与判定时间，按难度核实节拍。参阅[同押与音频细则](references/chords-and-audio.md)和 [Marker 时序标准](SKILL.md#marker-时序标准化)。
 3. 导出并读回谱面、事件和校准记录。入库时参阅[目录格式](docs/browser-library.md)。
 
-视频处理由助手结合本地工具完成，通常需要 FFmpeg 和 ffprobe。附带的 Python 工具支持面板图像匹配和 MIDI 核验。
+视频处理由助手结合本地工具完成，通常需要 FFmpeg 和 ffprobe。附带的 Python 工具支持面板图像匹配、[游戏拍手提示音检测与减弱](references/guide-claps.md)和 MIDI 核验。
 
 ## 可选的 MIDI 核验
 
